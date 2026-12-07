@@ -46,3 +46,5 @@ See more about the 2016 study: https://www.aeaweb.org/research/when-do-ski-resor
 - Snow totals are taken at different times for each source, which may yield data that is not completely accurate
   
 
+## AI Use Disclosure
+- I used AI (Claude) to help write and debug the collection and cleaning of my data. I also used it to help enhance and strengthen my visualizations. I also used it for help with formatting both the data and the help with the Github repository. 
