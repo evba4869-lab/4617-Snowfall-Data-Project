@@ -47,4 +47,4 @@ See more about the 2016 study: https://www.aeaweb.org/research/when-do-ski-resor
   
 
 ## AI Use Disclosure
-- I used AI (Claude) to help write and debug the collection and cleaning of my data. I also used it to help enhance and strengthen my visualizations. I also used it for help with formatting both the data and the help with the Github repository. 
+- I used AI (Claude) to help write and debug the collection and cleaning of my data. I also used it to help enhance and strengthen my visualizations. I also used it for help with formatting both the data and the help with the Github repository. I also used Claude for help with adding On the Snow to my collection and for collecting metric Data information
