@@ -1,11 +1,40 @@
-# 4617-Snowfall-Data-Project
-## Evan Bardinelli 
-## Research Question: Do ski resorts' posted snowfall amounts match independently tracked snowfall amounts? 
+# 4617-Snowfall-Data-Project || Evan Bardinelli
+
+## Research Question: 
+In the 2025-2026 ski season, spanning from December 1st, 2025 to April 1st, 2026, did Vail, Copper, and Loveland report higher new snow measurements than corresponding SNOTEL stations? 
+
+This project examines measured snow totals from three Colorado ski resorts, each one operated by a different parent company. Each mountain was paired with a nearby SNOTEL station, operated by the US Department of Agriculture. The scope of the project spans the 2025-2026 season, a notably low snow season. The results of this data are important to all skiers and riders, allowing for a better understanding of the true snow conditions. This project looked to back up the results of a 2016 study by Zinman and Zitzewitz.
+
+See more about the 2016 study: https://www.aeaweb.org/research/when-do-ski-resorts-exaggerate-new-snowfall
 
 
-### Data Visualization #1 SNOTEL DATA Station: 
-![Uploading Screenshot 2026-11-15 at 9.29.02 PM.png…]()
+
+## Data Collection 
+1. SNOTEL API - Independent Snow Totals
+- 366 Total Days of Data - 122 days from each individual resort
+- Snowfall totals are not reported as daily totals, so I had to calculate the daily differences to find new snow totals
+  - Vail Resort - Station 842
+
+  - Copper Mountain - Station 415
+
+  - Loveland Basin - Station 602
+ 
+2. Wayback Machine CDX API - Resort Reported Totals
+   - 28 Total Days of Report data across all three resorts
+     - 10 Total Days of Reported New Snow
+     - 18 Total Days of No New Snow Reported
+   -  Used BeautifulSoup to parse data
+   
+    
+- Ethical Collection and Personal Information
+  - No data included any personal information or information that needed to be excluded from final submission
+  - SNOTEL Data is public government data
+ 
+## Methods
+- SNOTEL depth calculation for each specified resort. 
+- Searched archived resort pages and listed successful runs
+- Extracted snow totals for each source and combined data sets on matching dates with new snow reported
+- Ignored days with no new snow to find average gap between resorts' reported amounts and SNOTEL readings
 
 
-### Data Collection
-#### I was able to successfully collect the full amount of snow data that I needed from the SNOTEL Data api, but I had issues getting the full amount of data from the wayback machine. I tried to collect the data from their and it was only able to return a little less than two weeks of data instead of the 4 full months that I was looking for. I am going to have to look into whether it was my code that was incorrect or if it was failing on the wayback machine side. 
+
