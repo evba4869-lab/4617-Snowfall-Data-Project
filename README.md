@@ -21,8 +21,8 @@ See more about the 2016 study: https://www.aeaweb.org/research/when-do-ski-resor
  
 2. Wayback Machine CDX API - Resort Reported Totals
    - 28 Total Days of Report data across all three resorts
-     - 10 Total Days of Reported New Snow
-     - 18 Total Days of No New Snow Reported
+     - 12 Total Days of Reported New Snow
+     - 16 Total Days of No New Snow Reported
    -  Used BeautifulSoup to parse data
    
     
@@ -37,4 +37,12 @@ See more about the 2016 study: https://www.aeaweb.org/research/when-do-ski-resor
 - Ignored days with no new snow to find average gap between resorts' reported amounts and SNOTEL readings
 
 
+## Findings & Limitations
+  - Full report covers all findings
+- SNOTEL Data provided all necessary data for snow, Wayback Machine gave very small amounts of captures. 
+- On 10 out of 12 days with matching new snow reports, resorts overreported snow totals by an average of 2.6 inches.
+- Results follow initial 2016 study findings
+  - Results are not thorough enough to make any concrete conclusions
+- Snow totals are taken at different times for each source, which may yield data that is not completely accurate
+  
 
