@@ -45,6 +45,17 @@ See more about the 2016 study: https://www.aeaweb.org/research/when-do-ski-resor
   - Results are not thorough enough to make any concrete conclusions
 - Snow totals are taken at different times for each source, which may yield data that is not completely accurate
   
+## How to reproduce
+
+**Setup:** `pip install requests pandas beautifulsoup4 matplotlib numpy`, and put your own name and email in each notebook's `HEADERS`.
+
+| Step | Notebook | What it does | Output |
+| --- | --- | --- | --- |
+| 1 | `[notebook with the SNOTEL code].ipynb` | Downloads daily snow depth and SWE from the USDA API and cleans it | `snotel_daily.csv` |
+| 2 | `[Wayback_Machine_Data_and_Visualizations.ipynb]` | Finds and downloads archived snow reports, extracts the 24-hour totals, matches them to SNOTEL and makes the charts | charts in `Visualizations/` |
+
+Run the steps in order. Step 2 takes 10–20 minutes because of polite pauses between requests
+
 
 ## AI Use Disclosure
 - I used AI (Claude) to help write and debug the collection and cleaning of my data. I also used it to help enhance and strengthen my visualizations. I also used it for help with formatting both the data and the help with the Github repository. I also used Claude for help with adding On the Snow to my collection and for collecting metric Data information
