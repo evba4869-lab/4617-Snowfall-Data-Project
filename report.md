@@ -46,3 +46,28 @@ Many of the points on the graph above show new snow reported on days where SNOTE
 Due to the minimal available resort data, it is difficult to pinpoint if one resort is consistently above the SNOTEL measurements. Loveland was the only resort to report higher snow totals on every day with snow recorded. As seen in the visualization below, each green dot above the dashed line represents days where snow was either recorded as the same or greater than SNOTEL measurements. The black line represents the resort's average difference on days where higher totals were recorded. The largest difference came from Loveland, reporting 8 inches of new snow when SNOTEL measured 0 inches. Vail also showed a similar trend to Loveland, reporting higher on 4 out of 5 snowy days. 
 (![Reported Snow Averages Vs SNOTEL Measurements](Visualizations//Ave_dif_report.png) 
 
+## Do the 
+
+# 6. Limitations
+## Small Sample 
+The biggest limitation holding back stronger conclusions is the sample size. Out of the 122 day season, I was able to only record 28 days of reported resort totals. With such a small sample, it is impossible to accurately and confidently conclude a noticeable difference. The SNOTEL API yielded useful data, but unfortunately there was not much that could be done due to the lack of Wayback Machine data. 
+The lack of useful data raises more questions about why, out of an entire season, those specific days are archived. Archived pages are only saved when an automated crawler captures the site or when a person requests a capture. 
+
+## Timing and Collection Differences
+SNOTEL stations' daily readings are collected at midnight each day, while resorts account for new snowfall in the morning around 8 am, before the mountain opens for the day. These differences can provide different total measurements and readings, possibly further skewing the data. SNOTEL stations are measured in close but separate locations from resort snow stake meters. This slight difference can allow for discrepancies in actual snowfall, and both readings could possibly be accurate. 
+Weather is another variable that could affect snow readings. Warmer or colder temperatures could allow the snow to melt or settle, changing the readings. SNOTEL stations record SWE, which would be a more accurate total of actual snow volume. However, resorts do not record this data, so it would be very difficult to get the matching SWE data. 
+
+
+## How do the results compare with the original study? 
+While the results and conclusions from my research are thin, the data that I was able to collect follows the same trend that the Zinman and Zitzewitz study found. It is important to note that the findings are similar, even with a different scope, more than ten years after the initial study. The main finding of the 2016 study showed a specific positive increase in snow totals on the weekend. With limited data, I was not able to specifically test if this trend was still true. 
+
+# 7. Conclusion 
+Snow report data from the 2025-2026 season points towards resorts reporting higher snow totals than independent measurements show. Snow totals from Vail, Copper, and Loveland reported more new snow by an average of 2.6 inches. These results agree with the findings of the 2016 Zinman and Zitzewitz study. This suggests that resorts could possibly be inflating their snow totals. However, due to the lack of Wayback Machine data, the data is not strong enough to be able to confidently conclude that this effect is true. Even with the lack of accessible data, the data shows a higher total about 85% of the time. Unfortunately, I was not able to formulate any conclusion on whether the parent companies make a difference in reporting differences. 
+
+A realistic takeaway from the data is to take resorts' new snow totals with a grain of salt. It can be useful to keep this in mind before committing to go to the mountain for a ski day. While it is likely that resorts do inflate their totals, cross-referencing and consciously checking different snow and news reports can help. 
+
+## How can this be reproduced for more accurate findings? 
+The main weakness of this research was the data source. Relying on the Wayback Machine meant that I was relying on whatever was accessible. Due to the time constraints and limitations of this project, I was not able to do this, but daily scraping of the entire season would give a much more accurate and thorough data set. This would yield a full season of snow data without the missing gaps. Additionally, including a larger data set with more mountains would produce enough data to measure the effect. This would allow you to confidently conclude the actual accuracy of resorts' snow readings. 
+
+## AI Use
+I used AI to help with writing and debugging data collection and cleaning code, compiling my data in a clean and organized manner. I checked any suggestions or revisions, running all blocks myself. I reviewed and edited all notebooks that I used, as well as the report. 
