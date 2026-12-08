@@ -29,6 +29,8 @@ See more about the 2016 study: https://www.aeaweb.org/research/when-do-ski-resor
 - Ethical Collection and Personal Information
   - No data included any personal information or information that needed to be excluded from final submission
   - SNOTEL Data is public government data
+  - Each request includes User Headers identifying user and class
+  - Brief pause after each request 
  
 ## Methods
 - SNOTEL depth calculation for each specified resort. 
