@@ -46,7 +46,7 @@ Many of the points on the graph above show new snow reported on days where SNOTE
 Due to the minimal available resort data, it is difficult to pinpoint if one resort is consistently above the SNOTEL measurements. Loveland was the only resort to report higher snow totals on every day with snow recorded. As seen in the visualization below, each green dot above the dashed line represents days where snow was either recorded as the same or greater than SNOTEL measurements. The black line represents the resort's average difference on days where higher totals were recorded. The largest difference came from Loveland, reporting 8 inches of new snow when SNOTEL measured 0 inches. Vail also showed a similar trend to Loveland, reporting higher on 4 out of 5 snowy days. 
 (![Reported Snow Averages Vs SNOTEL Measurements](Visualizations//Ave_dif_report.png) 
 
-## Do the 
+
 
 # 6. Limitations
 ## Small Sample 
