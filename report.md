@@ -38,4 +38,4 @@ The results were very thin, with the Wayback Machine returning 28/366 days, 7.6%
 
 Data suggests higher resort reporting numbers
 On 10 out of 12 days with recorded snow, resorts overreported compared to SNOTEL measurements by an average of 2.6 inches. This difference is shown in the visualization below, with each dot above the grey line representing an overreported total. 
-(Visualizations/Reported_Totals_vs_SNOTEL.png) 
+(![Reported Snow Totals Vs SNOTEL Totals](Visualizations/Reported_Totals_vs_SNOTEL.png) 
