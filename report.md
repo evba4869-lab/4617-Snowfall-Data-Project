@@ -39,3 +39,10 @@ The results were very thin, with the Wayback Machine returning 28/366 days, 7.6%
 Data suggests higher resort reporting numbers
 On 10 out of 12 days with recorded snow, resorts overreported compared to SNOTEL measurements by an average of 2.6 inches. This difference is shown in the visualization below, with each dot above the grey line representing an overreported total. 
 (![Reported Snow Totals Vs SNOTEL Totals](Visualizations/Reported_Totals_vs_SNOTEL.png) 
+Many of the points on the graph above show new snow reported on days where SNOTEL stations measure at or close to zero. This trend does suggest that snowfall is overreported, especially on days or even seasons where snowfall is minimal. 
+
+## Differences Between Resort Reporting
+
+Due to the minimal available resort data, it is difficult to pinpoint if one resort is consistently above the SNOTEL measurements. Loveland was the only resort to report higher snow totals on every day with snow recorded. As seen in the visualization below, each green dot above the dashed line represents days where snow was either recorded as the same or greater than SNOTEL measurements. The black line represents the resort's average difference on days where higher totals were recorded. The largest difference came from Loveland, reporting 8 inches of new snow when SNOTEL measured 0 inches. Vail also showed a similar trend to Loveland, reporting higher on 4 out of 5 snowy days. 
+(![Reported Snow Averages Vs SNOTEL Measurements](Visualizations//Ave_dif_report.png) 
+
